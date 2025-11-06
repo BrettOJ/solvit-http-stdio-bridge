@@ -1,0 +1,6 @@
+@McpHttpBridge_HostAddress = http://localhost:5105
+
+GET {{McpHttpBridge_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
