@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("McpHttpBridge")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d1b206c9a1475afcacc526f871f3b3ccc4edee5e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c46b0f281eb2a5a0dddbbb405fafd9b1d56a225")]
 [assembly: System.Reflection.AssemblyProductAttribute("McpHttpBridge")]
 [assembly: System.Reflection.AssemblyTitleAttribute("McpHttpBridge")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
